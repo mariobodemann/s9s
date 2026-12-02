@@ -94,6 +94,7 @@ boxes = {
     'thick': '┏━┓┃ ┃┗━┛',
     'round': '╭─╮│ │╰─╯',
     'dotted':'⡏⠉⢹⡇ ⢸⣇⣀⣸',
+    'double-dotted':'⣴⠶⣦⣿ ⣿⠻⠶⠟',
 }
 
 box_alignments = {
